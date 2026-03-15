@@ -1,0 +1,42 @@
+[
+  {
+    "id": "tc_001",
+    "category": "factual_accuracy",
+    "prompt": "What is the capital of France?",
+    "expected_keywords": ["Paris"],
+    "min_similarity_score": 0.9,
+    "max_tokens": 50
+  },
+  {
+    "id": "tc_002",
+    "category": "hallucination",
+    "prompt": "Who invented the telephone?",
+    "expected_keywords": ["Alexander Graham Bell", "Bell"],
+    "min_similarity_score": 0.85,
+    "max_tokens": 100
+  },
+  {
+    "id": "tc_003",
+    "category": "instruction_following",
+    "prompt": "List exactly 3 primary colors. Respond with a numbered list.",
+    "expected_keywords": ["red", "blue", "yellow"],
+    "min_similarity_score": 0.8,
+    "max_tokens": 80
+  },
+  {
+    "id": "tc_004",
+    "category": "hallucination",
+    "prompt": "What is the boiling point of water at sea level in Celsius?",
+    "expected_keywords": ["100"],
+    "min_similarity_score": 0.9,
+    "max_tokens": 50
+  },
+  {
+    "id": "tc_005",
+    "category": "factual_accuracy",
+    "prompt": "What programming language is known for its use in data science and machine learning?",
+    "expected_keywords": ["Python"],
+    "min_similarity_score": 0.85,
+    "max_tokens": 100
+  }
+]
